@@ -30,3 +30,6 @@ XAI ensures transparency and interpretability, which is critical for clinician t
 
 # Keywords
 Pulmonary Embolism (PE); Explainable Artificial Intelligence (XAI); Machine Learning (ML); Clinical Decision Support System (CDSS); CT Pulmonary Angiography (CTPA); Emergency Department (ED); Risk Stratification; Anatomical Classification; Extra Trees Classifier; SHAP Analysis.
+
+<img width="975" height="548" alt="image" src="https://github.com/user-attachments/assets/22262020-10b5-46ba-96ee-0a219b03f36a" />
+
